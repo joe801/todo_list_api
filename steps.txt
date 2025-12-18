@@ -1,0 +1,11 @@
+1. created directory and initialized project >> npm init -y
+2. >> npm install express dotenv
+3. >> npm install -D typescript ts-node @types/node @types/express nodemon eslint prettier
+4. configure typescript >> npx tsc --init
+5. configure prettier
+6. configure es lint
+    >> npm install --save-dev eslint prettier \
+        eslint-config-prettier eslint-plugin-prettier \
+        @typescript-eslint/eslint-plugin @typescript-eslint/parser
+
+7. set up git
