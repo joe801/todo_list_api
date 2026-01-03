@@ -9,3 +9,5 @@
         @typescript-eslint/eslint-plugin @typescript-eslint/parser
 
 7. set up git
+8. Create folder structure
+9. set up config and spinning server

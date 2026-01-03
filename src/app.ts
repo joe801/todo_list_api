@@ -1,6 +1,11 @@
-export function greet(person: string): string {
-  const name = 'Joe';
+import express from 'express';
 
-  console.log('Hello, ');
-  return 'Hi, ' + person + '!';
-}
+const app = express();
+
+app.use(express.json());
+
+app.get('/', (req, res) => {
+  res.send('Hello, World!');
+});
+
+export default app;
